@@ -6,7 +6,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #d0d0d0, #d0d0d0, #b30000);
+    background: linear-gradient(135deg, #d0d0d0, #d0d0d0, #8d8c8c);
     min-height: 100vh;
     display: flex;
     justify-content: center;
